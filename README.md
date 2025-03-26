@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on:<br>        -  Business Website<br>       -  Attendance Database<br> -  AI Sports Predictor<br><br>🌱 I’m currently learning<br>       - Algorithms and Data Structures<br>       - React.js<br>       - AI and Machine Learning<br>       - AWS<br>
+🔭 I’m currently working on:<br>        -  Business Website<br>       -  Attendance Database<br> -  AI Sports Predictor<br><br>🌱 I’m currently learning<br>       - React.js<br>       - AI and Machine Learning<br>       - AWS<br>
 
 
 ## 🌐 Socials:
