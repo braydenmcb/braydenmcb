@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on:<br>        -  Business Website<br>       -  Etsy Sales Analysis Dashboard<br> -  AI Sports Predictor<br><br>🌱 I’m currently learning<br>       - React.js<br>       - AI and Machine Learning<br>       - AWS<br>
+🔭 I’m currently working on:<br>        -  Business Website<br>       -  Etsy Sales Analysis Dashboard<br> -  Student Attendance Database<br><br>🌱 I’m currently learning<br>       - Comptia A+<br>       - AI and Machine Learning<br>       - CCNA<br>
 
 
 ## 🌐 Socials:
